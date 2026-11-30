@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Revas Realty
 
-## Getting Started
+A plain-spoken guide to Dholera — India's first greenfield smart city, on the
+Delhi–Mumbai Industrial Corridor — and to buying land in it without the hype.
 
-First, run the development server:
+Next.js with GSAP and Lenis for the scroll work. A single long-form page plus
+the buyer's guide.
+
+---
+
+## Screenshots
+
+Captured from the running dev server at 1600×900, in
+[`docs/screenshots/`](docs/screenshots/).
+
+### Hero
+
+Coordinates, the corridor it sits on, and the three framing claims — India's
+first greenfield smart city, DMIC connectivity, long-term growth potential.
+
+![Aerial view of the Dholera site under the DHOLERA headline](docs/screenshots/hero.webp)
+
+### The plan, the land, the bigger picture
+
+| The plan | The land |
+|---|---|
+| ![Section introducing the master plan](docs/screenshots/plan.webp) | ![The land section](docs/screenshots/land.webp) |
+
+### What makes the plan different
+
+Five points: a city drawn first, roads/rail/runway, industry as the anchor,
+utilities underground, room to breathe.
+
+![The five differentiators of the Dholera plan](docs/screenshots/different.webp)
+
+### From a vision to a neighbourhood
+
+The timeline — DMIC and Dholera SIR notified, master plan takes shape,
+activation area builds out, airport, fab and expressway.
+
+![Four-stage timeline from notification to airport, fab and expressway](docs/screenshots/timeline.webp)
+
+### The buyer's guide
+
+![Dholera Plot Buyer's Guide call to action](docs/screenshots/guide.webp)
+
+> The site's whole pitch is "without the hype", and the copy keeps to that —
+> it describes what is planned and what is built rather than promising returns.
+> Keep it that way. Any figure added later should be checkable against a public
+> source, and the timeline should say what has actually happened versus what is
+> scheduled.
+
+---
+
+## Running it
+
+The lockfile is `bun.lock`, so bun is the intended package manager:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+bun install
+bun run dev          # http://localhost:3000
+bun run build
+bun run start
+bun run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+npm works too, but it will write a `package-lock.json` that does not belong in
+the repo — delete it rather than committing it.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Notes
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **`AGENTS.md` is partly generated.** `next dev` writes the
+  `nextjs-agent-rules` and `nextjs-agent-feedback` blocks and restores them if
+  removed, so commit the file with your work rather than trying to strip them —
+  removing them from a diff only recreates the change.
+- This Next.js version has breaking changes from older conventions. The
+  generated note in `AGENTS.md` says to read the relevant guide in
+  `node_modules/next/dist/docs/` before writing code, which is worth doing.
