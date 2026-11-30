@@ -1,5 +1,11 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Screenshot
+
+<img src="docs/screenshots/01-home.png" alt="Revas Realty home" width="640">
+
+More in [docs/screenshots/](docs/screenshots/).
+
 ## Getting Started
 
 First, run the development server:
